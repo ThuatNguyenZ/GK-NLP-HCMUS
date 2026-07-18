@@ -1,0 +1,27 @@
+{
+  "volume": 5,
+  "results": [
+    {
+      "han_chars_expected": 8227,
+      "han_chars_actual": 8227,
+      "han_chars_match": true,
+      "n_ours": 75,
+      "n_truth": 82,
+      "mean_abs_error": 0.04081437798953747,
+      "pct_within_tol": 0.52,
+      "juan": 205,
+      "match_method": "header-anchor"
+    },
+    {
+      "han_chars_expected": 10149,
+      "han_chars_actual": 10149,
+      "han_chars_match": true,
+      "n_ours": 113,
+      "n_truth": 136,
+      "mean_abs_error": 0.030204005735320838,
+      "pct_within_tol": 0.6637168141592921,
+      "juan": 177,
+      "match_method": "ratio-split"
+    }
+  ]
+}

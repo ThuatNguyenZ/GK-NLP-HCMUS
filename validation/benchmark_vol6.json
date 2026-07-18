@@ -1,0 +1,38 @@
+{
+  "volume": 6,
+  "results": [
+    {
+      "han_chars_expected": 10739,
+      "han_chars_actual": 10739,
+      "han_chars_match": true,
+      "n_ours": 88,
+      "n_truth": 83,
+      "mean_abs_error": 0.031895970528708066,
+      "pct_within_tol": 0.48863636363636365,
+      "juan": 5,
+      "match_method": "header-anchor"
+    },
+    {
+      "han_chars_expected": 5508,
+      "han_chars_actual": 5508,
+      "han_chars_match": true,
+      "n_ours": 62,
+      "n_truth": 72,
+      "mean_abs_error": 0.05356249372526162,
+      "pct_within_tol": 0.25806451612903225,
+      "juan": 1,
+      "match_method": "ratio-split"
+    },
+    {
+      "han_chars_expected": 7072,
+      "han_chars_actual": 7072,
+      "han_chars_match": true,
+      "n_ours": 185,
+      "n_truth": 60,
+      "mean_abs_error": 0.040341806479408895,
+      "pct_within_tol": 0.3891891891891892,
+      "juan": 47,
+      "match_method": "ratio-split"
+    }
+  ]
+}

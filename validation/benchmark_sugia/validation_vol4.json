@@ -1,0 +1,21 @@
+{
+  "volume": 4,
+  "results": [
+    {
+      "n_ours": 96,
+      "n_truth": 100,
+      "mean_abs_error": 0.009949888022760995,
+      "pct_within_tol": 0.9375,
+      "juan": 117,
+      "match_method": "header-anchor"
+    },
+    {
+      "n_ours": 109,
+      "n_truth": 133,
+      "mean_abs_error": 0.02386627189306967,
+      "pct_within_tol": 0.7155963302752294,
+      "juan": 141,
+      "match_method": "ratio-split"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "paddleocr-vl-1.6",
+    "mineru-hybrid"
+  ],
+  "reference_source": "paddleocr-vl-1.6",
+  "vote_method": "char-majority",
+  "n_pages": 1141,
+  "n_blocks": 7726,
+  "needs_review_count": 6505,
+  "avg_agreement": 0.933
+}
