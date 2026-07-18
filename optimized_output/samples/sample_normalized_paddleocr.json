@@ -1,0 +1,74 @@
+{
+  "_stage": "B1 normalize + B1.5 filter — phiên bản OPTIMIZE của RIÊNG 1 model",
+  "_note": "Output PaddleOCR sau khi chuẩn hoá: bbox->bbox_norm[0-1], gắn layout_score, thống nhất type, đã lọc rác (bỏ header/số trang/ảnh).",
+  "source": "paddleocr-vl-1.6",
+  "page_index": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "content": "CHÍNH BIÊN",
+      "bbox_norm": [
+        0.406,
+        0.273,
+        0.597,
+        0.302
+      ],
+      "layout_score": 0.8522
+    },
+    {
+      "type": "text",
+      "content": "ĐỀ NHỊ KỶ - QUYỀN CXVII",
+      "bbox_norm": [
+        0.341,
+        0.33,
+        0.663,
+        0.359
+      ],
+      "layout_score": 0.3948
+    },
+    {
+      "type": "subtitle",
+      "content": "THỰC LỤC VỀ THÁNH TỐ NHÂN HOÀNG ĐỀ",
+      "bbox_norm": [
+        0.259,
+        0.378,
+        0.743,
+        0.403
+      ],
+      "layout_score": 0.4048
+    },
+    {
+      "type": "text",
+      "content": "Giáp Ngọ, năm Minh Mệnh thứ 15 [1834] (Thanh Đạo Quang năm thứ 14), mùa xuân, tháng giêng, ngày mồng 1. Dụ rằng : Phàm quan Kinh lệ được ban yên, mà có tang không dự, thì đều gia ơn ban thưởng chiếu theo phẩm. Lại cho rằng để tang cũng có tang nhẹ tang nặng, mà trong hạng lại nhất khái không dự lễ triều hạ thì thực chưa có phân biệt. Chuẩn y lời bàn của bộ Lễ : từ nay phàm quan viên trong Kinh và ngoài các tỉnh có tang 3 năm vẫn theo lệ trước, trong 27 tháng, đều miễn lễ triều hạ ; nếu gặp tang 1 năm, thì tứ phẩm trở lên cho miễn triều hạ 3 tháng ; ngũ phẩm trở xuống miễn 1 tháng ; đều bắt đầu kể từ ngày được tin cáo phó. Việc này được ghi làm lệ lâu dài.",
+      "bbox_norm": [
+        0.12,
+        0.435,
+        0.878,
+        0.637
+      ],
+      "layout_score": 0.9319
+    },
+    {
+      "type": "text",
+      "content": "Chuẩn cho các quan to nhỏ trong Kinh và ngoài các tỉnh : từ năm Minh Mệnh thứ 14 [1833] trở về trước, nhân vì việc công phải phạt đều do bộ làm danh sách, đợi Chỉ, rộng tha.",
+      "bbox_norm": [
+        0.118,
+        0.639,
+        0.875,
+        0.704
+      ],
+      "layout_score": 0.9205
+    },
+    {
+      "type": "text",
+      "content": "Thường tiến và gạo 6 tháng cho 99 trạm từ Thừa Thiên vào Nam đến Gia Định và từ Thừa Thiên ra Bắc đến Hà Nội (Thừa Thiên 6 trạm, Quảng Nam 7 trạm, Quảng Ngãi 5 trạm, Bình Định 6 trạm, Phú Yên 6 trạm, Khánh Hòa 11 trạm, Bình Thuận 16 trạm, Biên Hòa 5 trạm, Gia Định 3 trạm, Quảng Trị 4 trạm, Quảng Bình 6 trạm, Hà Tĩnh 6 trạm, Nghệ An 5 trạm, Thanh Hoa 5 trạm, Ninh Bình 2 trạm, Hà Nội 6 trạm. Duy có trạm Ninh Đa mỗi tháng tiến 40 quan, gạo 25 phương, còn các trạm mỗi tháng đều tiến 30 quan, gạo 20 phương). Còn những trạm ít việc, năm ngoái cũng có những việc khẩn cấp phải truyền độ nên cũng gia án thường cấp có thứ bậc khác nhau (Gia Định, Gia Lộc 1 trạm, Định Tường 3 trạm, Vĩnh Long 2 trạm, An Giang 4 trạm, Hà Tiên 1 trạm, Bắc Ninh 4 trạm, Thái Nguyên 1 trạm,",
+      "bbox_norm": [
+        0.116,
+        0.707,
+        0.875,
+        0.933
+      ],
+      "layout_score": 0.9524
+    }
+  ]
+}
