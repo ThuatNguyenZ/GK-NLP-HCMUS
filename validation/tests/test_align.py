@@ -1,7 +1,24 @@
 # -*- coding: utf-8 -*-
 """Test Stage 2 (align.py + season_anchor.py): unit, không cần data thật."""
-from validation.align import split_by_ratio
+from validation.align import align_juan, split_by_ratio
 from validation.season_anchor import find_season_month, split_entries_by_group
+
+
+# ---------- align_juan: gộp câu Hán-rỗng ----------
+def test_align_juan_no_empty_han_and_conserves():
+    # 4 ký tự Hán nhưng 6 câu Việt -> vài câu sẽ bị Hán rỗng -> phải gộp
+    han_fascicle = {"juan": 1, "groups": [{"text": "甲乙丙丁"}]}
+    entries = [{"id": "e0", "needs_review": False,
+                "text": "Câu một. Câu hai. Câu ba. Câu bốn. Câu năm. Câu sáu."}]
+    pairs = align_juan(han_fascicle, entries, "ratio-split")
+    assert pairs, "phải có ít nhất 1 cặp"
+    assert all(p.han_text.strip() for p in pairs), "không cặp nào được có Hán rỗng"
+    # bảo toàn: nối phần Hán các cặp = text gốc
+    assert "".join(p.han_text for p in pairs) == "甲乙丙丁"
+    # mọi câu Việt vẫn xuất hiện đủ (gộp chứ không mất)
+    joined = " ".join(p.viet_text for p in pairs)
+    for c in ["Câu một", "Câu sáu"]:
+        assert c in joined
 
 
 # ---------- split_by_ratio ----------

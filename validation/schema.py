@@ -44,13 +44,18 @@ class VolumeReport:
 
 @dataclass
 class EntryPair:
-    """Stage 2 — 1 cặp mục sử liệu đã ghép Hán/Việt, sẵn sàng xuất."""
+    """Stage 2 — 1 cặp câu song ngữ Hán/Việt đã ghép, sẵn sàng xuất.
+
+    `han_text`/`viet_text` là mức CÂU (sau tách câu phía Việt + cắt Hán theo tỷ lệ).
+    """
     juan: int
     han_text: str
     viet_text: str
     alignment_method: str                # "anchor+ratio" | "ratio-only"
     needs_review: bool
     viet_entry_id: Optional[str] = None
+    viet_sent_index: Optional[int] = None  # thứ tự câu trong entry gốc
+    pair_id: Optional[str] = None          # gán ở pipeline: "{matacpham}-{NNNN}"
 
     def to_json(self) -> dict:
         return asdict(self)
